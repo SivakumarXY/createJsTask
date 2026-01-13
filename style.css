@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Space+Grotesk:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&display=swap');
+
+html {
+
+    font-size: 62.5%;
+}
+
+body {
+
+    margin: 0;
+    background-image: radial-gradient(rgba(22, 1, 34, 1) 100.3%);
+    font-family: "Geom", sans-serif;
+    font-family: "Space Grotesk", sans-serif;
+
+}
+
+h1,
+h2,
+h3 {
+
+    font-family: "Space Grotesk", sans-serif;
+    text-align: center;
+
+
+
+}
+
+
+
+h1 {
+
+    color: white;
+    margin-top: 50px;
+
+}
+
+
+
+
+
+.getClass {
+
+    background: white;
+    box-shadow: 0 4px 20px lightgray;
+
+    min-height: 50vh;
+    /* width: 50vw; */
+    border-radius: 10px;
+    margin-top: 30px;
+    padding: 20px;
+
+    max-width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+
+
+}
+
+
+.createBox {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    height: 100vh;
+}
+
+
+.tableWrap {
+
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid lightgray;
+
+    white-space: nowrap;
+}
+
+th {
+    font-weight: 600;
+}
+
+
+.container {
+
+    border: 5px solid blue;
+    max-inline-size: 1000px;
+    margin-inline: auto;
+}
+
+
+
+
+
+
+
+@media screen and (min-width:600px) {
+
+    html {
+
+        font-size: 130%;
+    }
+
+    h1 {
+
+        font-size: 2.027rem;
+    }
+
+    h2 {
+
+        font-size: 1.5rem;
+
+        /* 1.802rem */
+    }
+
+
+
+    .tableWrap {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 600px;
+    }
+
+    th,
+    td {
+        white-space: nowrap;
+        font-size: 1.1rem;
+    }
+
+}
